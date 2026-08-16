@@ -1,0 +1,7 @@
+order_id,order_date,customer_name,product,category,quantity,unit_price,city
+2001,2026-08-10,Rahul,Laptop,Electronics,1,50000,Delhi
+2002,2026-08-11,Priya,Mouse,Electronics,2,800,Mumbai
+2003,2026-08-12,Amit,Chair,Furniture,-2,3500,Patna
+2004,invalid-date,Neha,Keyboard,Electronics,1,1500,Delhi
+2005,2026-08-14,Rohit,Monitor,Electronics,abc,12000,Mumbai
+2001,2026-08-10,Rahul,Laptop,Electronics,1,50000,Delhi
